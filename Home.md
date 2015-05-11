@@ -4,7 +4,7 @@ Here are a series of notes, weblinks, and other resources that should aid in hel
 
 Notes
 ---
-[Haskell-101](html/haskell-101.html)  
+[Haskell-101](http://github.com/maaronking/learnusahaskell/wiki/html/haskell-101.html)  
  * Here is a series of notes titled Haskell 101.  They are a summary of concepts from various places.  The vast majority are paraphrasing and direct quotes from learnyouahaskell.com.
 
 Good learning resources:  
